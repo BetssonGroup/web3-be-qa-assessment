@@ -15,12 +15,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{02EA681E
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Documentation", "Documentation", "{7EC92918-A6B4-434A-B196-28C233A5FC87}"
 	ProjectSection(SolutionItems) = preProject
-		README.md = README.md
+		..\README.md = ..\README.md
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Instructions", "Instructions", "{139F64D3-395E-4805-9976-3114EF881F2A}"
 	ProjectSection(SolutionItems) = preProject
-		..\instructions\BE-QA-INSTRUCTIONS.md = ..\instructions\BE-QA-INSTRUCTIONS.md
 		..\instructions\BE-QA-PREP.md = ..\instructions\BE-QA-PREP.md
 	EndProjectSection
 EndProject

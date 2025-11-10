@@ -1,6 +1,6 @@
 using System.Globalization;
 using System.Numerics;
-using Collatz.Core;
+using Collatz.Core.Contracts;
 
 namespace Collatz.Api.Internal;
 

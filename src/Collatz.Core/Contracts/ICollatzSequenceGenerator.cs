@@ -1,6 +1,4 @@
-using System.Collections.Generic;
-
-namespace Collatz.Core
+namespace Collatz.Core.Contracts
 {
  /// <summary>
  /// Defines contract for generating a Collatz sequence for a given starting value.

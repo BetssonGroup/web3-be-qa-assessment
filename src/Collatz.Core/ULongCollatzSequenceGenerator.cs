@@ -1,3 +1,5 @@
+using Collatz.Core.Contracts;
+
 namespace Collatz.Core;
 
 /// <summary>
