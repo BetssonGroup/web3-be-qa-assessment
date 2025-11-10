@@ -1,3 +1,4 @@
+using Collatz.Core.Contracts;
 using System.Numerics;
 
 namespace Collatz.Core;

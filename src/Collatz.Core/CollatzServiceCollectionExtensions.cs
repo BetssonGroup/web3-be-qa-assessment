@@ -1,4 +1,5 @@
 ﻿using System.Numerics;
+using Collatz.Core.Contracts;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Collatz.Core
