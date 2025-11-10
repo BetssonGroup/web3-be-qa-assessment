@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Collatz.Api", "Collatz.Api\Collatz.Api.csproj", "{E884365E-BBA9-FBB7-8BE4-BF3BD21986EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Collatz.Core", "Collatz.Core\Collatz.Core.csproj", "{1C07FC55-2299-4830-BFD7-33AFBDB1DE4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Collatz.Core.UnitTests", "Collatz.Core.UnitTests\Collatz.Core.UnitTests.csproj", "{9FE9CE5A-FF8D-4612-BF1E-0784F2F983A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Collatz.Api.IntegrationTests", "Collatz.Api.IntegrationTests\Collatz.Api.IntegrationTests.csproj", "{C1A9A67A-FD0D-4417-AD10-BCC4D86344E2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Documentation", "Documentation", "{7EC92918-A6B4-434A-B196-28C233A5FC87}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Instructions", "Instructions", "{139F64D3-395E-4805-9976-3114EF881F2A}"
+	ProjectSection(SolutionItems) = preProject
+		..\instructions\BE-QA-INSTRUCTIONS.md = ..\instructions\BE-QA-INSTRUCTIONS.md
+		..\instructions\BE-QA-PREP.md = ..\instructions\BE-QA-PREP.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E884365E-BBA9-FBB7-8BE4-BF3BD21986EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E884365E-BBA9-FBB7-8BE4-BF3BD21986EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E884365E-BBA9-FBB7-8BE4-BF3BD21986EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E884365E-BBA9-FBB7-8BE4-BF3BD21986EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C07FC55-2299-4830-BFD7-33AFBDB1DE4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C07FC55-2299-4830-BFD7-33AFBDB1DE4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C07FC55-2299-4830-BFD7-33AFBDB1DE4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C07FC55-2299-4830-BFD7-33AFBDB1DE4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FE9CE5A-FF8D-4612-BF1E-0784F2F983A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FE9CE5A-FF8D-4612-BF1E-0784F2F983A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FE9CE5A-FF8D-4612-BF1E-0784F2F983A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FE9CE5A-FF8D-4612-BF1E-0784F2F983A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1A9A67A-FD0D-4417-AD10-BCC4D86344E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1A9A67A-FD0D-4417-AD10-BCC4D86344E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1A9A67A-FD0D-4417-AD10-BCC4D86344E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1A9A67A-FD0D-4417-AD10-BCC4D86344E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9FE9CE5A-FF8D-4612-BF1E-0784F2F983A5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{C1A9A67A-FD0D-4417-AD10-BCC4D86344E2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C2588B0D-65E2-4F35-B0A5-32F6BC04FD01}
+	EndGlobalSection
+EndGlobal

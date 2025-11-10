@@ -1,0 +1,6 @@
+@Collatz.Api_HostAddress = http://localhost:5020
+
+GET {{Collatz.Api_HostAddress}}/collatz/27
+Accept: application/json
+
+###
